@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/refresh-assets",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/life-events",
+      "schedule": "0 9 * * *"
+    },
+    {
+      "path": "/api/cron/ledger-sync",
+      "schedule": "0 7 * * *"
+    }
+  ]
+}
